@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fafaf7" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="每天花 3 分钟，挑战 4 道原创高考风格趣题。逻辑、计算、阅读、空间，逐题看解析，和朋友一起练。"
+    />
+    <meta property="og:title" content="脑力日课 · 给大脑热个身" />
+    <meta property="og:description" content="今天的 4 道趣题，你能答对几道？免费，无需登录。" />
+    <meta property="og:image" content="https://zj05409.github.io/brain-break-daily/assets/flight.webp" />
+    <meta property="og:url" content="https://zj05409.github.io/brain-break-daily/" />
+    <title>脑力日课 · 每天 3 分钟，给大脑热个身</title>
+    <link rel="icon" href="assets/plane.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/flight.webp" as="image" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header class="shell mast">
+      <a href="./" class="brand"><img src="assets/plane.svg" width="43" height="40" alt="" />脑力日课</a>
+      <nav aria-label="工具">
+        <button data-action="history">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 11a9 9 0 1 1 2.5 7.3M3 5v6h6M12 7v5l3 2" /></svg
+          ><span>练习</span>记录
+        </button>
+        <button data-action="feedback">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M20.8 13.8a5 5 0 0 1-5 5H11L5.2 22v-4a5 5 0 0 1-2.4-4.3V8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5Z"
+            />
+            <path d="M8 9h8m-8 4h5" /></svg
+          ><span>意见</span>反馈
+        </button>
+        <button data-action="font" role="switch" aria-checked="false">
+          大字版<i class="switch"></i>
+        </button>
+      </nav>
+    </header>
+    <main id="app" class="shell" tabindex="-1">
+      <noscript>请在浏览器中开启 JavaScript，即可开始今日练习。</noscript>
+    </main>
+    <footer class="shell">
+      <span>原创高考风格题，仅供日常娱乐练习，不作健康评估。</span>
+      <button data-action="privacy">数据与隐私</button>
+    </footer>
+    <dialog aria-labelledby="dialogTitle" id="dialog"></dialog>
+    <aside id="toast" role="status" hidden></aside>
+  </body>
+</html>

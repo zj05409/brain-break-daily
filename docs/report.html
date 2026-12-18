@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/plane.svg" type="image/svg+xml" />
+    <title>试用反馈 · 脑力日课</title>
+    <style>
+      .shell {
+        max-width: 1020px;
+      }
+      .report {
+        padding-bottom: 40px;
+      }
+      .report .panel {
+        padding: 22px;
+        max-width: none;
+        margin: 0;
+        border-radius: 18px;
+      }
+      .report h1 {
+        font-size: 1.9rem;
+      }
+      .report h2 {
+        font-size: 1.16rem;
+        margin-bottom: 8px;
+      }
+      .report p,
+      .report small {
+        color: var(--sub);
+      }
+      .report .row {
+        flex-wrap: wrap;
+      }
+      .report .row button {
+        font-size: 0.93rem;
+        min-height: 42px;
+        padding: 7px 15px;
+      }
+      .pair,
+      .kpi {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        margin: 18px 0;
+      }
+      .kpi {
+        grid-template-columns: repeat(4, 1fr);
+      }
+      .kpi b {
+        display: block;
+        font-size: 1.8rem;
+      }
+      .kpi small {
+        display: block;
+      }
+      .chart {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        gap: 12px;
+        padding: 7px 0;
+      }
+      .chart .track {
+        width: 100%;
+        height: 10px;
+      }
+      .chart i {
+        background: #407bcf;
+      }
+      .table {
+        overflow: auto;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        white-space: nowrap;
+        font-size: 0.92rem;
+      }
+      td,
+      th {
+        text-align: right;
+        padding: 9px;
+        border-bottom: 1px solid var(--line);
+      }
+      td:first-child,
+      th:first-child {
+        text-align: left;
+      }
+      #status {
+        margin: 12px 0;
+      }
+      .report a {
+        text-decoration: underline;
+      }
+      .report .note p {
+        margin: 6px 0;
+      }
+      .report button {
+        white-space: nowrap;
+      }
+      @media (max-width: 760px) {
+        .pair {
+          grid-template-columns: 1fr;
+        }
+        .kpi {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .report .panel {
+          padding: 14px;
+        }
+        .kpi,
+        .pair {
+          gap: 10px;
+        }
+      }
+    </style>
+    <script type="module" src="report.js"></script>
+  </head>
+  <body>
+    <header class="shell mast">
+      <a class="brand" href="./?preview"><img src="assets/plane.svg" alt="" />脑力日课</a
+      ><a href="https://github.com/zj05409/brain-break-daily/issues">公开留言 ↗</a>
+    </header>
+    <main class="shell report">
+      <div class="row">
+        <h1>试用反馈</h1>
+        <div class="row">
+          <button class="secondary" id="reload">刷新</button
+          ><button class="secondary" id="export" hidden>导出 CSV</button>
+        </div>
+      </div>
+      <p id="status" role="status">正在读取公开计数…</p>
+      <div id="results"></div>
+      <div class="note">
+        <h2>怎么读这些数字</h2>
+        <p>
+          北京时间，近 28
+          个自然日，包含今天。浏览器每天对同一动作计一次，多天相加是人次。多个设备、清除记录、拦截统计、网络失败及公开接口的重复或虚假提交都会影响数字。只作小规模试用参考。
+        </p>
+        <p>
+          次日再练只统计首次开练后的第二天。分母排除今天和昨天首次开练的人，确保有一整天可回来。价格意向只统计提交问卷的人，不能当作实际购买率。
+        </p>
+        <p>
+          首次试跑建议先邀请 30
+          位成年人，不提供答题帮助。若开练多但做完的少，先查卡在哪题。若愿意再来的人多、次日再练的人少，访谈原因。邀请满一周再决定是否扩充题库。
+        </p>
+      </div>
+    </main>
+  </body>
+</html>
