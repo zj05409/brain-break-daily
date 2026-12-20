@@ -23,7 +23,7 @@ export const counts = {
   friend: '来自分享链接',
   poll: '收到反馈',
 }
-export const campaigns = { family: '家人邀请', work: '同事邀请' }
+export const campaigns = { family: '家人邀请', work: '同事邀请', wechat: '公众号文章' }
 export const stages = ['first', 'complete', 'nextday', 'price0', 'poll']
 export const cohortKeys = Object.keys(campaigns).flatMap((c) => stages.map((s) => c + '_' + s))
 export const allowed = new Set([
